@@ -1,33 +1,37 @@
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:padding="24dp"
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
 
     <EditText
         android:id="@+id/etUsername"
-        android:hint="Username"
         android:layout_width="match_parent"
-        android:layout_height="48dp"/>
+        android:layout_height="48dp"
+        android:hint="Username" />
 
     <EditText
         android:id="@+id/etEmail"
         android:hint="Email"
         android:height="48dp"
         android:layout_width="match_parent"
-        android:layout_height="48dp"/>
+        android:layout_height="48dp"
+        />
 
     <EditText
-        android:id="@+id/etPassword"
-        android:hint="Password"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"/>
+        android:id="@+id/password"
+        android:layout_height="48dp"
+        android:hint="@string/prompt_password"
+        android:layout_width="match_parent"/>
 
     <Button
         android:id="@+id/btnRegister"
-        android:text="Register"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="32dp"
+        android:hint="Register"/>
 
 </LinearLayout>
