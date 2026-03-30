@@ -40,7 +40,7 @@ class LoginActivity : AppCompatActivity() {
         userViewModel = UserViewModel(repository)
 
         binding.btnLogin.setOnClickListener {
-            val email = binding.username.text.toString()
+            val email = binding.etEmail.text.toString()
             val password = binding.password.text.toString()
 
             if (email.isEmpty() || password.isEmpty()) {

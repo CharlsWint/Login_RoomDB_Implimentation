@@ -61,6 +61,8 @@ dependencies {
     implementation(libs.androidx.annotation)
     implementation(libs.androidx.lifecycle.livedata.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    implementation(libs.navigation.fragment.ktx)
+    implementation(libs.navigation.ui.ktx)
     // Room database
     val roomVersion = "2.6.1" // Using a stable version is usually safer
     implementation("androidx.room:room-runtime:$roomVersion")
