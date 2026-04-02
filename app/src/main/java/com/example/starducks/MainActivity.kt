@@ -23,7 +23,7 @@ class MainActivity : AppCompatActivity() {
 
         val button = findViewById<Button>(R.id.btnhome)
         button.setOnClickListener {
-            val intent = Intent(this, LoginActivity::class.java)
+            val intent = Intent(this, homepage::class.java)
             startActivity(intent)
         }
     }
